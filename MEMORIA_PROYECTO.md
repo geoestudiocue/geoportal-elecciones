@@ -141,7 +141,8 @@ geoportal-elecciones/
       filtros por organización, clic en mapa y detalle de candidaturas.
 - [x] Sin errores en consola del navegador.
 - [x] `.gitignore`, `.env.example`, `README.md`, `ARQUITECTURA.md`.
-- [x] Repositorio Git inicializado (rama `main`, archivos preparados sin commit).
+- [x] Repositorio Git creado, primer commit y push a GitHub
+      (`geoestudiocue/geoportal-elecciones`, rama `main`).
 
 ## 8. Cómo ejecutar
 
@@ -223,5 +224,5 @@ python scripts/cargar_datos.py --reload
   participación) y un selector votos/triunfos en organizaciones.
 - Se inicializó Git y se dejaron los archivos preparados para el primer commit.
 - Se creó el repositorio privado `geoestudiocue/geoportal-elecciones` y se subió
-  la rama `main` con el primer commit.
+  la rama `main` con el primer commit (`06250fd`).
 - Se creó este documento de memoria.

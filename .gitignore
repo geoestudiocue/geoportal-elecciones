@@ -1,0 +1,16 @@
+# Dependencias y secretos
+node_modules/
+.next/
+dist/
+.env
+.env.*
+!.env.example
+.vercel/
+/capas/
+/respaldos/
+GUIA_GEOPORTAL*.md
+FICHA_PROYECTO.md
+CREDENCIALES*.md
+*.log
+__pycache__/
+.venv/

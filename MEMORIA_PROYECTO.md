@@ -69,7 +69,7 @@ geoportal-elecciones/
 │  └─ src/lib/                # DB, tipos, colores, cliente de datos
 ├─ respaldos/                 # (ignorado)
 ├─ README.md
-├─ ARQUITECTURA.md
+├─ ARQUITECTURA.md            # Local, no se publica
 └─ MEMORIA_PROYECTO.md        # Este archivo
 ```
 
@@ -140,7 +140,8 @@ geoportal-elecciones/
 - [x] Pruebas en navegador: 221 cantones / 24 provincias, cambio de dignidad,
       filtros por organización, clic en mapa y detalle de candidaturas.
 - [x] Sin errores en consola del navegador.
-- [x] `.gitignore`, `.env.example`, `README.md`, `ARQUITECTURA.md`.
+- [x] `.gitignore`, `.env.example`, `README.md`, `MEMORIA_PROYECTO.md`.
+      `ARQUITECTURA.md` se conserva solo en local y está excluido por Git.
 - [x] Repositorio Git creado, primer commit y push a GitHub
       (`geoestudiocue/geoportal-elecciones`, rama `main`).
 

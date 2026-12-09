@@ -15,6 +15,7 @@ dist/
 GUIA_GEOPORTAL*.md
 FICHA_PROYECTO.md
 CREDENCIALES*.md
+ARQUITECTURA.md
 *.log
 __pycache__/
 .venv/

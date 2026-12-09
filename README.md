@@ -43,7 +43,7 @@ geoportal-elecciones/
 │  ├─ src/components/         # Mapa, detalle, ranking, organizaciones
 │  └─ src/lib/                # Acceso a datos, tipos y escalas de color
 ├─ respaldos/                 # Respaldos locales (no se versiona)
-└─ ARQUITECTURA.md            # Decisiones técnicas y modelo de datos
+└─ MEMORIA_PROYECTO.md        # Avance, decisiones y pendientes
 ```
 
 ## Requisitos

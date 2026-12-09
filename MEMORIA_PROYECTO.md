@@ -185,10 +185,29 @@ python scripts/cargar_datos.py --reload
 - Antes de publicar, revisar que `git status` no incluya `.env*`, `.gpkg`, `.csv`
   ni `node_modules`.
 
+### Auditoría del repositorio remoto (2026-12-08)
+
+Se clonó el repositorio desde GitHub en una carpeta temporal y se revisó el
+árbol y **todo el historial** (2 commits):
+
+- 37 archivos versionados; solo `.env.example` y `web/.env.example`, con valores
+  de ejemplo (`postgresql://usuario:clave@host/...`), sin credenciales reales.
+- Ningún archivo de datos (`.gpkg`, `.csv`, `.xlsx`, `.shp`, `.dbf`).
+- Se buscaron los valores literales de `.env.supabase`, `web/.env.local` y
+  `.env.github` (URL de conexión, contraseña y token) en el árbol y en todos los
+  commits: **cero coincidencias**.
+- Sin credenciales embebidas en el código: la app lee `DATABASE_URL` del entorno.
+- El remoto solo tiene la rama `main`, sin tags ni otras ramas.
+- `git config` local no guarda el token: el push se autenticó con un encabezado
+  temporal. No hay `~/.git-credentials`.
+- **Visibilidad actual del repositorio: pública.** Se creó privado y luego cambió
+  a público. No contiene secretos, pero conviene decidir si se mantiene así.
+
 ## 10. Pendientes y próximos pasos
 
-1. **Publicación:** hecho. Repositorio privado en
-   <https://github.com/geoestudiocue/geoportal-elecciones>, rama `main`.
+1. **Publicación:** hecho. Repositorio en
+   <https://github.com/geoestudiocue/geoportal-elecciones>, rama `main`
+   (visibilidad pública; se creó privado).
 2. **Despliegue:** importar `web/` en Vercel y configurar `DATABASE_URL` (y
    `DATABASE_SSL=true` si el proveedor lo exige).
 3. **Revisión visual:** validar tonos, leyendas y textos con el usuario; ajustar
